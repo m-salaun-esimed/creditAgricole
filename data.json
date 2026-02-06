@@ -1,0 +1,234 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Forum innovation bancaire PACA",
+      "description": "Événement dédié à l'innovation et à la transformation digitale bancaire.",
+      "type": "conference",
+      "status": "a_venir",
+      "date": {
+        "start": "2026-03-15T09:00:00",
+        "end": "2026-03-15T17:00:00"
+      },
+      "location": {
+        "city": "Marseille",
+        "address": "Palais du Pharo",
+        "country": "France"
+      },
+      "participants": { "count": 300 },
+      "image_url": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+      "metadata": {
+        "created_at": "2026-02-01T10:00:00Z",
+        "updated_at": "2026-02-01T10:00:00Z",
+        "tags": ["banque", "innovation", "paca"]
+      }
+    },
+    {
+      "id": 2,
+      "title": "Atelier cybersécurité bancaire",
+      "description": "Sensibilisation aux risques cyber pour les professionnels du secteur bancaire.",
+      "type": "atelier",
+      "status": "en_cours",
+      "date": {
+        "start": "2026-02-05T09:00:00",
+        "end": "2026-02-07T16:00:00"
+      },
+      "location": {
+        "city": "Aix-en-Provence",
+        "address": "Campus Crédit Agricole",
+        "country": "France"
+      },
+      "participants": { "count": 80 },
+      "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b",
+      "metadata": {
+        "created_at": "2026-01-20T08:00:00Z",
+        "updated_at": "2026-02-05T09:00:00Z",
+        "tags": ["cybersecurite", "banque"]
+      }
+    },
+    {
+      "id": 3,
+      "title": "Rencontre startups & finance",
+      "description": "Mise en relation entre startups régionales et acteurs financiers.",
+      "type": "networking",
+      "status": "a_venir",
+      "date": {
+        "start": "2026-04-02T14:00:00",
+        "end": "2026-04-02T19:00:00"
+      },
+      "location": {
+        "city": "Nice",
+        "address": "Centre d'affaires CA",
+        "country": "France"
+      },
+      "participants": { "count": 120 },
+      "image_url": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7",
+      "metadata": {
+        "created_at": "2026-02-02T11:00:00Z",
+        "updated_at": "2026-02-02T11:00:00Z",
+        "tags": ["startup", "finance"]
+      }
+    },
+    {
+      "id": 4,
+      "title": "Conférence finance durable",
+      "description": "Engagements du Crédit Agricole pour une finance responsable.",
+      "type": "conference",
+      "status": "passe",
+      "date": {
+        "start": "2025-11-20T10:00:00",
+        "end": "2025-11-20T16:00:00"
+      },
+      "location": {
+        "city": "Toulon",
+        "address": "Zénith de Toulon",
+        "country": "France"
+      },
+      "participants": { "count": 250 },
+      "image_url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+      "metadata": {
+        "created_at": "2025-10-01T09:00:00Z",
+        "updated_at": "2025-11-21T10:00:00Z",
+        "tags": ["finance", "durable"]
+      }
+    },
+    {
+      "id": 5,
+      "title": "Journée recrutement jeunes talents",
+      "description": "Recrutement et stages pour étudiants et jeunes diplômés.",
+      "type": "recrutement",
+      "status": "a_venir",
+      "date": {
+        "start": "2026-05-10T09:00:00",
+        "end": "2026-05-10T15:00:00"
+      },
+      "location": {
+        "city": "Avignon",
+        "address": "Agence centrale CA",
+        "country": "France"
+      },
+      "participants": { "count": 200 },
+      "image_url": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+      "metadata": {
+        "created_at": "2026-02-03T10:30:00Z",
+        "updated_at": "2026-02-03T10:30:00Z",
+        "tags": ["recrutement", "jeunes"]
+      }
+    },
+    {
+      "id": 6,
+      "title": "Séminaire gestion des risques",
+      "description": "Analyse et gestion des risques financiers.",
+      "type": "seminaire",
+      "status": "en_cours",
+      "date": {
+        "start": "2026-02-06T09:00:00",
+        "end": "2026-02-08T17:00:00"
+      },
+      "location": {
+        "city": "Gap",
+        "address": "Centre CA Alpes",
+        "country": "France"
+      },
+      "participants": { "count": 60 },
+      "image_url": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0",
+      "metadata": {
+        "created_at": "2026-01-25T09:00:00Z",
+        "updated_at": "2026-02-06T09:00:00Z",
+        "tags": ["risques", "finance"]
+      }
+    },
+    {
+      "id": 7,
+      "title": "Workshop data & banque",
+      "description": "Utilisation de la data dans les services bancaires.",
+      "type": "workshop",
+      "status": "a_venir",
+      "date": {
+        "start": "2026-06-01T10:00:00",
+        "end": "2026-06-01T17:00:00"
+      },
+      "location": {
+        "city": "Cannes",
+        "address": "Palais des Congrès",
+        "country": "France"
+      },
+      "participants": { "count": 90 },
+      "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+      "metadata": {
+        "created_at": "2026-02-04T12:00:00Z",
+        "updated_at": "2026-02-04T12:00:00Z",
+        "tags": ["data", "banque"]
+      }
+    },
+    {
+      "id": 8,
+      "title": "Rencontre clients professionnels",
+      "description": "Échanges avec les clients entreprises de la région.",
+      "type": "rencontre",
+      "status": "passe",
+      "date": {
+        "start": "2025-12-05T18:00:00",
+        "end": "2025-12-05T21:00:00"
+      },
+      "location": {
+        "city": "Arles",
+        "address": "Espace CA Pro",
+        "country": "France"
+      },
+      "participants": { "count": 70 },
+      "image_url": "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70",
+      "metadata": {
+        "created_at": "2025-11-01T10:00:00Z",
+        "updated_at": "2025-12-06T10:00:00Z",
+        "tags": ["clients", "professionnels"]
+      }
+    },
+    {
+      "id": 9,
+      "title": "Conférence agriculture & finance",
+      "description": "Solutions financières pour le monde agricole.",
+      "type": "conference",
+      "status": "a_venir",
+      "date": {
+        "start": "2026-07-12T09:30:00",
+        "end": "2026-07-12T16:30:00"
+      },
+      "location": {
+        "city": "Digne-les-Bains",
+        "address": "Salle des Congrès",
+        "country": "France"
+      },
+      "participants": { "count": 180 },
+      "image_url": "https://images.unsplash.com/photo-1500382017468-9049fed747ef",
+      "metadata": {
+        "created_at": "2026-02-05T09:00:00Z",
+        "updated_at": "2026-02-05T09:00:00Z",
+        "tags": ["agriculture", "finance"]
+      }
+    },
+    {
+      "id": 10,
+      "title": "Afterwork réseau PACA",
+      "description": "Moment d'échange informel entre partenaires régionaux.",
+      "type": "networking",
+      "status": "en_cours",
+      "date": {
+        "start": "2026-02-07T18:00:00",
+        "end": "2026-02-07T21:00:00"
+      },
+      "location": {
+        "city": "Salon-de-Provence",
+        "address": "Agence CA",
+        "country": "France"
+      },
+      "participants": { "count": 50 },
+      "image_url": "https://images.unsplash.com/photo-1515169067865-5387ec356754",
+      "metadata": {
+        "created_at": "2026-02-06T10:00:00Z",
+        "updated_at": "2026-02-07T18:00:00Z",
+        "tags": ["reseau", "paca"]
+      }
+    }
+  ]
+}
