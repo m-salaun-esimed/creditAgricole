@@ -1,0 +1,485 @@
+{
+    "activities": [
+        {
+            "id": "yoga",
+            "label": "Yoga",
+            "icon": "Activity"
+        },
+        {
+            "id": "running",
+            "label": "Course à pied",
+            "icon": "Activity"
+        },
+        {
+            "id": "meditation",
+            "label": "Méditation",
+            "icon": "Moon"
+        },
+        {
+            "id": "fitness",
+            "label": "Fitness",
+            "icon": "Dumbbell"
+        },
+        {
+            "id": "hiking",
+            "label": "Randonnée",
+            "icon": "Mountain"
+        },
+        {
+            "id": "cooking",
+            "label": "Cuisine",
+            "icon": "ChefHat"
+        },
+        {
+            "id": "baking",
+            "label": "Pâtisserie",
+            "icon": "Cake"
+        },
+        {
+            "id": "gardening",
+            "label": "Jardinage",
+            "icon": "Sprout"
+        },
+        {
+            "id": "diy",
+            "label": "Bricolage",
+            "icon": "Hammer"
+        },
+        {
+            "id": "painting",
+            "label": "Peinture",
+            "icon": "Palette"
+        },
+        {
+            "id": "drawing",
+            "label": "Dessin",
+            "icon": "Pen"
+        },
+        {
+            "id": "photography",
+            "label": "Photographie",
+            "icon": "Camera"
+        },
+        {
+            "id": "music",
+            "label": "Musique",
+            "icon": "Music"
+        },
+        {
+            "id": "reading",
+            "label": "Lecture",
+            "icon": "Book"
+        },
+        {
+            "id": "writing",
+            "label": "Écriture",
+            "icon": "Edit"
+        },
+        {
+            "id": "coding",
+            "label": "Programmation",
+            "icon": "Code"
+        },
+        {
+            "id": "gaming",
+            "label": "Jeux vidéo",
+            "icon": "Gamepad"
+        },
+        {
+            "id": "boardgames",
+            "label": "Jeux de société",
+            "icon": "Dice"
+        },
+        {
+            "id": "volunteering",
+            "label": "Bénévolat",
+            "icon": "Heart"
+        },
+        {
+            "id": "ecology",
+            "label": "Écologie",
+            "icon": "Leaf"
+        },
+        {
+            "id": "languages",
+            "label": "Langues",
+            "icon": "Languages"
+        },
+        {
+            "id": "travel",
+            "label": "Voyage",
+            "icon": "Plane"
+        },
+        {
+            "id": "cinema",
+            "label": "Cinéma",
+            "icon": "Film"
+        },
+        {
+            "id": "theater",
+            "label": "Théâtre",
+            "icon": "Drama"
+        },
+        {
+            "id": "dance",
+            "label": "Danse",
+            "icon": "Music"
+        },
+        {
+            "id": "history",
+            "label": "Histoire",
+            "icon": "Landmark"
+        },
+        {
+            "id": "science",
+            "label": "Sciences",
+            "icon": "Microscope"
+        },
+        {
+            "id": "tech",
+            "label": "Technologie",
+            "icon": "Cpu"
+        },
+        {
+            "id": "fashion",
+            "label": "Mode",
+            "icon": "Shirt"
+        },
+        {
+            "id": "pets",
+            "label": "Animaux",
+            "icon": "Dog"
+        },
+        {
+            "id": "conference",
+            "label": "Conférence",
+            "icon": "Groups"
+        },
+        {
+            "id": "atelier",
+            "label": "Atelier",
+            "icon": "Lightbulb"
+        },
+        {
+            "id": "networking",
+            "label": "Networking",
+            "icon": "ChatBubble"
+        },
+        {
+            "id": "recrutement",
+            "label": "Recrutement",
+            "icon": "Work"
+        },
+        {
+            "id": "seminaire",
+            "label": "Séminaire",
+            "icon": "BusinessCenter"
+        },
+        {
+            "id": "workshop",
+            "label": "Workshop",
+            "icon": "Handyman"
+        },
+        {
+            "id": "rencontre",
+            "label": "Rencontre",
+            "icon": "Groups"
+        }
+    ],
+    "events": [
+        {
+            "id": 999,
+            "title": "Nuit du code",
+            "category": "coding",
+            "distance": 0.1,
+            "date": "2026-02-07T18:00:00",
+            "location": "Palais Neptune, Toulon",
+            "image": "https://isen-mediterranee.fr/wp-content/uploads/2026/01/nuitducode26-1200x777.jpg",
+            "description": "Nuit du code en partenariat avec le crédit agricole.",
+            "author": "Crédit Agricole",
+            "attendees": 150,
+            "status": "en_cours",
+            "lat": 43.1242,
+            "lng": 5.928
+        },
+        {
+            "id": 1,
+            "title": "Yoga au Mourillon",
+            "category": "yoga",
+            "distance": 0.8,
+            "date": "2023-11-20T10:00:00",
+            "location": "Plages du Mourillon, Toulon",
+            "image": "https://images.unsplash.com/photo-1544367563-121910aace75?auto=format&fit=crop&w=800&q=80",
+            "description": "Séance de yoga en plein air face à la mer.",
+            "author": "Asso Zen",
+            "attendees": 15,
+            "lat": 43.108,
+            "lng": 5.935
+        },
+        {
+            "id": 11,
+            "title": "Forum innovation bancaire PACA",
+            "category": "conference",
+            "distance": 3.2,
+            "date": "2026-03-15T09:00:00",
+            "location": "Palais du Pharo, Marseille",
+            "image": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d",
+            "description": "Événement dédié à l'innovation et à la transformation digitale bancaire.",
+            "author": "Crédit Agricole PACA",
+            "attendees": 300,
+            "lat": 43.295,
+            "lng": 5.360
+        },
+        {
+            "id": 12,
+            "title": "Atelier cybersécurité bancaire",
+            "category": "atelier",
+            "distance": 1.5,
+            "date": "2026-02-05T09:00:00",
+            "location": "Campus Crédit Agricole, Aix-en-Provence",
+            "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b",
+            "description": "Sensibilisation aux risques cyber pour les professionnels du secteur bancaire.",
+            "author": "Sécurité CA",
+            "attendees": 80,
+            "lat": 43.520,
+            "lng": 5.440
+        },
+        {
+            "id": 13,
+            "title": "Rencontre startups & finance",
+            "category": "networking",
+            "distance": 5.8,
+            "date": "2026-04-02T14:00:00",
+            "location": "Centre d'affaires CA, Nice",
+            "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7",
+            "description": "Mise en relation entre startups régionales et acteurs financiers.",
+            "author": "CA Innovation",
+            "attendees": 120,
+            "lat": 43.710,
+            "lng": 7.260
+        },
+        {
+            "id": 14,
+            "title": "Conférence finance durable",
+            "category": "conference",
+            "distance": 10.2,
+            "date": "2025-11-20T10:00:00",
+            "location": "Zénith de Toulon",
+            "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+            "description": "Engagements du Crédit Agricole pour une finance responsable.",
+            "author": "Crédit Agricole",
+            "attendees": 250,
+            "lat": 43.130,
+            "lng": 5.950
+        },
+        {
+            "id": 15,
+            "title": "Journée recrutement jeunes talents",
+            "category": "recrutement",
+            "distance": 2.1,
+            "date": "2026-05-10T09:00:00",
+            "location": "Agence centrale CA, Avignon",
+            "image": "https://images.unsplash.com/photo-1522071820081-009f0129c71c",
+            "description": "Recrutement et stages pour étudiants et jeunes diplômés.",
+            "author": "RH CA",
+            "attendees": 200,
+            "lat": 43.940,
+            "lng": 4.800
+        },
+        {
+            "id": 16,
+            "title": "Séminaire gestion des risques",
+            "category": "seminaire",
+            "distance": 45.0,
+            "date": "2026-02-06T09:00:00",
+            "location": "Centre CA Alpes, Gap",
+            "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0",
+            "description": "Analyse et gestion des risques financiers.",
+            "author": "CA Alpes",
+            "attendees": 60,
+            "lat": 44.560,
+            "lng": 6.080
+        },
+        {
+            "id": 17,
+            "title": "Workshop data & banque",
+            "category": "workshop",
+            "distance": 15.3,
+            "date": "2026-06-01T10:00:00",
+            "location": "Palais des Congrès, Cannes",
+            "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+            "description": "Utilisation de la data dans les services bancaires.",
+            "author": "Data Lab CA",
+            "attendees": 90,
+            "lat": 43.550,
+            "lng": 7.010
+        },
+        {
+            "id": 18,
+            "title": "Rencontre clients professionnels",
+            "category": "rencontre",
+            "distance": 8.7,
+            "date": "2025-12-05T18:00:00",
+            "location": "Espace CA Pro, Arles",
+            "image": "https://images.unsplash.com/photo-1529333166437-7750a6dd5a70",
+            "description": "Échanges avec les clients entreprises de la région.",
+            "author": "CA Pro",
+            "attendees": 70,
+            "lat": 43.670,
+            "lng": 4.630
+        },
+        {
+            "id": 19,
+            "title": "Conférence agriculture & finance",
+            "category": "conference",
+            "distance": 12.5,
+            "date": "2026-07-12T09:30:00",
+            "location": "Salle des Congrès, Digne-les-Bains",
+            "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef",
+            "description": "Solutions financières pour le monde agricole.",
+            "author": "CA Agri",
+            "attendees": 180,
+            "lat": 44.090,
+            "lng": 6.230
+        },
+        {
+            "id": 20,
+            "title": "Afterwork réseau PACA",
+            "category": "networking",
+            "distance": 4.1,
+            "date": "2026-02-07T18:00:00",
+            "location": "Agence CA, Salon-de-Provence",
+            "image": "https://images.unsplash.com/photo-1515169067865-5387ec356754",
+            "description": "Moment d'échange informel entre partenaires régionaux.",
+            "author": "Réseau CA",
+            "attendees": 50
+        },
+        {
+            "id": 2,
+            "title": "Atelier Cuisine Provençale",
+            "category": "cooking",
+            "distance": 2.3,
+            "date": "2023-11-21T18:30:00",
+            "location": "Maison de la Créativité, Toulon",
+            "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
+            "description": "Apprenez à cuisiner des plats délicieux du sud.",
+            "author": "Sud Chef",
+            "attendees": 8,
+            "lat": 43.125,
+            "lng": 5.930
+        },
+        {
+            "id": 3,
+            "title": "Randonnée Mont Faron",
+            "category": "hiking",
+            "distance": 5.1,
+            "date": "2023-11-22T09:00:00",
+            "location": "Départ Téléphérique",
+            "image": "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=800&q=80",
+            "description": "Découverte des sentiers avec vue sur la rade.",
+            "author": "Toulon Rando",
+            "attendees": 25,
+            "lat": 43.145,
+            "lng": 5.940
+        },
+        {
+            "id": 4,
+            "title": "Soirée Jeux de Société",
+            "category": "boardgames",
+            "distance": 1.2,
+            "date": "2023-11-23T19:00:00",
+            "location": "Le Bar à Jeux, Toulon",
+            "image": "https://images.unsplash.com/photo-1632501641765-e568d28b0015?auto=format&fit=crop&w=800&q=80",
+            "description": "Venez découvrir de nouveaux jeux et rencontrer du monde.",
+            "author": "Ludothèque",
+            "attendees": 12,
+            "lat": 43.122,
+            "lng": 5.925
+        },
+        {
+            "id": 5,
+            "title": "Nettoyage du Port",
+            "category": "ecology",
+            "distance": 0.5,
+            "date": "2023-11-25T14:00:00",
+            "location": "Port de Toulon",
+            "image": "https://images.unsplash.com/photo-1618477461853-5f8dd68aa61f?auto=format&fit=crop&w=800&q=80",
+            "description": "Action citoyenne pour un port plus propre.",
+            "author": "Toulon Propre",
+            "attendees": 30,
+            "lat": 43.118,
+            "lng": 5.932
+        },
+        {
+            "id": 6,
+            "title": "Cours d'Initiation Guitare",
+            "category": "music",
+            "distance": 3.4,
+            "date": "2023-11-26T16:00:00",
+            "location": "Opéra de Toulon",
+            "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=800&q=80",
+            "description": "Premier cours gratuit pour débutants.",
+            "author": "Zik Asso",
+            "attendees": 5,
+            "lat": 43.123,
+            "lng": 5.931
+        },
+        {
+            "id": 7,
+            "title": "Jardin Alexandre 1er",
+            "category": "gardening",
+            "distance": 1.8,
+            "date": "2023-11-27T10:00:00",
+            "location": "Centre Ville",
+            "image": "https://images.unsplash.com/photo-1416879895691-dc6ce3a63644?auto=format&fit=crop&w=800&q=80",
+            "description": "Venez nous aider à planter les bulbes pour le printemps.",
+            "author": "Mains Vertes",
+            "attendees": 18,
+            "lat": 43.126,
+            "lng": 5.929
+        },
+        {
+            "id": 8,
+            "title": "Atelier Poterie",
+            "category": "diy",
+            "distance": 4.2,
+            "date": "2023-11-28T18:00:00",
+            "location": "Atelier du Port",
+            "image": "https://images.unsplash.com/photo-1565193566173-7a641d7e9749?auto=format&fit=crop&w=800&q=80",
+            "description": "Découverte du tournage et modelage.",
+            "author": "Art & Argile",
+            "attendees": 6,
+            "lat": 43.119,
+            "lng": 5.933
+        },
+        {
+            "id": 9,
+            "title": "Club de Lecture",
+            "category": "reading",
+            "distance": 0.3,
+            "date": "2023-11-29T19:30:00",
+            "location": "Médiathèque Chalucet",
+            "image": "https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=80",
+            "description": "Discussion autour du livre du mois.",
+            "author": "Les Bouquineurs",
+            "attendees": 10,
+            "lat": 43.127,
+            "lng": 5.932
+        },
+        {
+            "id": 10,
+            "title": "Coding Dojo",
+            "category": "coding",
+            "distance": 6.5,
+            "date": "2023-11-30T19:00:00",
+            "location": "TVT Innovation, Toulon",
+            "image": "https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=800&q=80",
+            "description": "Entraînement au code en pair programming.",
+            "author": "Dev Community",
+            "attendees": 20,
+            "lat": 43.128,
+            "lng": 5.935
+        }
+    ],
+    "users": []
+}
