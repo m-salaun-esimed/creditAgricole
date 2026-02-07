@@ -44,14 +44,12 @@ const DashboardPage = () => {
                     <h1 className="text-3xl font-bold text-gray-900">Tableau de Bord Social</h1>
                     <p className="text-gray-600">Mesure de l'impact et du lien social sur le territoire.</p>
                 </div>
-                <div className="bg-white px-4 py-2 rounded-lg border border-gray-200 text-sm font-medium text-gray-600 shadow-sm">
-                    📍 Quartier : <span className="text-gray-900 font-bold">Marais, Paris</span>
-                </div>
+
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <StatCard
-                    title="Citoyens Actifs"
+                    title="Utilisateurs Actifs"
                     value={STATS.activeUsers}
                     icon={Users}
                     colorClass="bg-blue-100 text-blue-600"
@@ -123,7 +121,7 @@ const DashboardPage = () => {
                     </div>
                 </div>
             </div>
-        </div>
+        </div >
     );
 };
 

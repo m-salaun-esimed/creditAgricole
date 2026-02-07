@@ -55,7 +55,7 @@ const ChatPage = () => {
                     <h2 className="text-white font-bold text-lg">Cléa</h2>
                     <p className="text-primary-100 text-xs flex items-center">
                         <span className="w-2 h-2 bg-green-400 rounded-full mr-1.5 animate-pulse"></span>
-                        En ligne - Quartier Marais
+                        En ligne - Toulon
                     </p>
                 </div>
             </div>
@@ -68,8 +68,8 @@ const ChatPage = () => {
                         className={`flex ${msg.type === 'user' ? 'justify-end' : 'justify-start'}`}
                     >
                         <div className={`max-w-[85%] md:max-w-[70%] rounded-2xl p-4 shadow-sm ${msg.type === 'user'
-                                ? 'bg-primary-600 text-white rounded-br-none'
-                                : 'bg-white text-gray-800 border border-gray-100 rounded-bl-none'
+                            ? 'bg-primary-600 text-white rounded-br-none'
+                            : 'bg-white text-gray-800 border border-gray-100 rounded-bl-none'
                             }`}>
                             <p className="leading-relaxed text-sm md:text-base">{msg.text}</p>
 

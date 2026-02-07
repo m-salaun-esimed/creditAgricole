@@ -5,6 +5,7 @@ import HomePage from './pages/HomePage';
 import CommunityPage from './pages/CommunityPage';
 import ReportPage from './pages/ReportPage';
 import ProfilePage from './pages/ProfilePage';
+import DashboardPage from './pages/DashboardPage';
 import ChatPage from './pages/ChatPage';
 import EventDetailsPage from './pages/EventDetailsPage';
 
@@ -23,6 +24,7 @@ function App() {
           <Route path="chat" element={<ChatPage />} />
           {/* Note: EventDetailsPage was routed at root level in previous steps, ensuring it stays accessible */}
         </Route>
+        <Route path="/admin/stats" element={<DashboardPage />} />
         <Route path="/event/:id" element={<EventDetailsPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

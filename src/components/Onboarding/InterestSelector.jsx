@@ -84,9 +84,9 @@ const InterestSelector = ({ onComplete }) => {
                     <button
                         onClick={handleSave}
                         disabled={selected.length === 0}
-                        className="w-full max-w-md px-12 py-4 bg-primary-600 text-white text-lg font-bold rounded-2xl shadow-lg hover:bg-primary-700 disabled:opacity-50 disabled:cursor-not-allowed transition-all transform hover:-translate-y-1"
+                        className="w-full max-w-md px-12 py-4 bg-blue-600 text-white text-lg font-bold rounded-2xl shadow-lg hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed transition-all transform hover:-translate-y-1"
                     >
-                        C'est parti !
+                        Valider
                     </button>
                 </div>
             </div>

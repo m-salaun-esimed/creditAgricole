@@ -71,10 +71,9 @@ const HomePage = () => {
     };
 
     const handleResetFilters = () => {
-        localStorage.removeItem('userInterests');
+        localStorage.setItem('userInterests', '[]'); // Store empty array to prevent onboarding loop
         setUserInterests([]);
         setFilteredEvents(events); // Show all events
-        // Don't show onboarding again, just show feed
     };
 
     // Determine events to display based on view
@@ -116,8 +115,11 @@ const HomePage = () => {
                                 Tout voir
                             </button>
                         )}
-                        <button className="text-white opacity-80 hover:opacity-100">
-                            <Search size={24} />
+                        <button
+                            onClick={() => setShowOnboarding(true)}
+                            className="text-white opacity-80 hover:opacity-100"
+                        >
+                            <SlidersHorizontal size={24} />
                         </button>
                     </div>
                 </div>
