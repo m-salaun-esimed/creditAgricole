@@ -1,11 +1,14 @@
 import React, { useState } from 'react';
+import * as Avatar from '@radix-ui/react-avatar';
 import { Heart, MessageCircle, Share2, MapPin, Calendar, Info, ChevronRight } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
+import ShareModal from '../UI/ShareModal';
 
 const FeedItem = ({ event, isLiked, onToggleLike }) => {
     const navigate = useNavigate();
     // const [isLiked, setIsLiked] = useState(false); // Removed local state
     const [likeCount, setLikeCount] = useState(Math.floor(Math.random() * 50) + 10); // Keep mock count for now, visually updated by prop
+    const [showShareModal, setShowShareModal] = useState(false);
 
     const handleLike = (e) => {
         e.stopPropagation();
@@ -15,11 +18,18 @@ const FeedItem = ({ event, isLiked, onToggleLike }) => {
 
     const handleShare = (e) => {
         e.stopPropagation();
-        alert("Lien copié ! (Simulation)");
+        setShowShareModal(true);
     };
 
     return (
         <div className="relative w-full h-screen snap-start shrink-0 bg-black">
+            <ShareModal
+                isOpen={showShareModal}
+                onClose={() => setShowShareModal(false)}
+                eventUrl={`${window.location.origin}/event/${event.id}`}
+                eventTitle={event.title}
+            />
+
             {/* Background Image */}
             <img
                 src={event.image}
@@ -75,29 +85,41 @@ const FeedItem = ({ event, isLiked, onToggleLike }) => {
                 className="absolute bottom-0 left-0 right-0 p-5 pb-24 z-10 bg-gradient-to-t from-black/80 to-transparent cursor-pointer"
                 onClick={() => navigate(`/event/${event.id}`)}
             >
+                {/* Social Context Badge */}
+                <div className="flex items-center gap-2 mb-3">
+                    <div className="flex -space-x-2">
+                        <img className="w-5 h-5 rounded-full border border-white" src={`https://ui-avatars.com/api/?name=${event.author.charAt(0)}&background=random`} alt="User" />
+                        <img className="w-5 h-5 rounded-full border border-white" src={`https://ui-avatars.com/api/?name=User&background=random`} alt="User" />
+                    </div>
+                    <span className="text-white/90 text-xs font-medium">
+                        <span className="font-bold">{event.attendees ? event.attendees : Math.floor(Math.random() * 34) + 12} participants</span>
+                    </span>
+                </div>
+
                 <div className="flex items-center gap-2 mb-2">
-                    <span className="bg-primary-500/80 backdrop-blur text-white px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wide">
+                    <span className="bg-primary-500 text-white px-2 py-0.5 rounded text-xs font-bold uppercase tracking-wide">
                         {event.category}
                     </span>
-                    <div className="flex items-center text-gray-300 text-xs">
+                    <div className="flex items-center bg-white/20 backdrop-blur-md text-white px-2 py-0.5 rounded text-xs font-medium border border-white/20">
+                        <Calendar size={12} className="mr-1" />
+                        {new Date(event.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })}
+                    </div>
+                    <div className="flex items-center text-gray-300 text-xs ml-auto">
                         <MapPin size={12} className="mr-1" />
-                        {event.location}
                         {event.distance && (
-                            <span className="ml-2 pl-2 border-l border-gray-500">
-                                à {event.distance} km
-                            </span>
+                            <span>{event.distance} km</span>
                         )}
                     </div>
                 </div>
 
-                <h2 className="text-2xl font-bold text-white mb-2 leading-tight pr-16">{event.title}</h2>
+                <h2 className="text-2xl font-bold text-white mb-2 leading-tight pr-16 drop-shadow-lg">{event.title}</h2>
 
                 <p className="text-gray-200 text-sm line-clamp-2 mb-3 pr-12 opacity-90">
                     {event.description}
                 </p>
 
                 <div className="flex items-center gap-2 text-primary-300 font-medium text-sm animate-pulse">
-                    <span>En savoir plus</span>
+                    <span>Voir les détails</span>
                     <ChevronRight size={16} />
                 </div>
             </div>

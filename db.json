@@ -188,7 +188,7 @@
     ],
     "events": [
         {
-            "id": 999,
+            "id": "999",
             "title": "Nuit du code",
             "category": "coding",
             "distance": 0.1,
@@ -197,19 +197,19 @@
             "image": "https://isen-mediterranee.fr/wp-content/uploads/2026/01/nuitducode26-1200x777.jpg",
             "description": "Nuit du code en partenariat avec le crédit agricole.",
             "author": "Crédit Agricole",
-            "attendees": 150,
+            "attendees": 221,
             "status": "en_cours",
             "lat": 43.1242,
             "lng": 5.928
         },
         {
-            "id": 1,
+            "id": "1",
             "title": "Yoga au Mourillon",
             "category": "yoga",
             "distance": 0.8,
-            "date": "2023-11-20T10:00:00",
+            "date": "2026-11-20T10:00:00",
             "location": "Plages du Mourillon, Toulon",
-            "image": "https://images.unsplash.com/photo-1544367563-121910aace75?auto=format&fit=crop&w=800&q=80",
+            "image": "https://media.istockphoto.com/id/500130316/fr/photo/caucasien-femme-pratiquant-le-yoga-%C3%A0-seashore.jpg?s=612x612&w=0&k=20&c=aoFf5jewyjrVVHWdwH_TakA4hpTXpuxwmOoMB35zwh0=",
             "description": "Séance de yoga en plein air face à la mer.",
             "author": "Asso Zen",
             "attendees": 15,
@@ -217,7 +217,7 @@
             "lng": 5.935
         },
         {
-            "id": 11,
+            "id": "11",
             "title": "Forum innovation bancaire PACA",
             "category": "conference",
             "distance": 3.2,
@@ -231,7 +231,7 @@
             "lng": 5.360
         },
         {
-            "id": 12,
+            "id": "12",
             "title": "Atelier cybersécurité bancaire",
             "category": "atelier",
             "distance": 1.5,
@@ -245,7 +245,7 @@
             "lng": 5.440
         },
         {
-            "id": 13,
+            "id": "13",
             "title": "Rencontre startups & finance",
             "category": "networking",
             "distance": 5.8,
@@ -259,7 +259,7 @@
             "lng": 7.260
         },
         {
-            "id": 14,
+            "id": "14",
             "title": "Conférence finance durable",
             "category": "conference",
             "distance": 10.2,
@@ -273,7 +273,7 @@
             "lng": 5.950
         },
         {
-            "id": 15,
+            "id": "15",
             "title": "Journée recrutement jeunes talents",
             "category": "recrutement",
             "distance": 2.1,
@@ -287,7 +287,7 @@
             "lng": 4.800
         },
         {
-            "id": 16,
+            "id": "16",
             "title": "Séminaire gestion des risques",
             "category": "seminaire",
             "distance": 45.0,
@@ -301,7 +301,7 @@
             "lng": 6.080
         },
         {
-            "id": 17,
+            "id": "17",
             "title": "Workshop data & banque",
             "category": "workshop",
             "distance": 15.3,
@@ -315,7 +315,7 @@
             "lng": 7.010
         },
         {
-            "id": 18,
+            "id": "18",
             "title": "Rencontre clients professionnels",
             "category": "rencontre",
             "distance": 8.7,
@@ -329,7 +329,7 @@
             "lng": 4.630
         },
         {
-            "id": 19,
+            "id": "19",
             "title": "Conférence agriculture & finance",
             "category": "conference",
             "distance": 12.5,
@@ -343,7 +343,7 @@
             "lng": 6.230
         },
         {
-            "id": 20,
+            "id": "20",
             "title": "Afterwork réseau PACA",
             "category": "networking",
             "distance": 4.1,
@@ -355,11 +355,11 @@
             "attendees": 50
         },
         {
-            "id": 2,
+            "id": "2",
             "title": "Atelier Cuisine Provençale",
             "category": "cooking",
             "distance": 2.3,
-            "date": "2023-11-21T18:30:00",
+            "date": "2026-11-21T18:30:00",
             "location": "Maison de la Créativité, Toulon",
             "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80",
             "description": "Apprenez à cuisiner des plats délicieux du sud.",
@@ -369,11 +369,11 @@
             "lng": 5.930
         },
         {
-            "id": 3,
+            "id": "3",
             "title": "Randonnée Mont Faron",
             "category": "hiking",
             "distance": 5.1,
-            "date": "2023-11-22T09:00:00",
+            "date": "2026-11-22T09:00:00",
             "location": "Départ Téléphérique",
             "image": "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=800&q=80",
             "description": "Découverte des sentiers avec vue sur la rade.",
@@ -383,11 +383,11 @@
             "lng": 5.940
         },
         {
-            "id": 4,
+            "id": "4",
             "title": "Soirée Jeux de Société",
             "category": "boardgames",
             "distance": 1.2,
-            "date": "2023-11-23T19:00:00",
+            "date": "2026-11-23T19:00:00",
             "location": "Le Bar à Jeux, Toulon",
             "image": "https://images.unsplash.com/photo-1632501641765-e568d28b0015?auto=format&fit=crop&w=800&q=80",
             "description": "Venez découvrir de nouveaux jeux et rencontrer du monde.",
@@ -397,11 +397,11 @@
             "lng": 5.925
         },
         {
-            "id": 5,
+            "id": "5",
             "title": "Nettoyage du Port",
             "category": "ecology",
             "distance": 0.5,
-            "date": "2023-11-25T14:00:00",
+            "date": "2026-11-25T14:00:00",
             "location": "Port de Toulon",
             "image": "https://images.unsplash.com/photo-1618477461853-5f8dd68aa61f?auto=format&fit=crop&w=800&q=80",
             "description": "Action citoyenne pour un port plus propre.",
@@ -411,11 +411,11 @@
             "lng": 5.932
         },
         {
-            "id": 6,
+            "id": "6",
             "title": "Cours d'Initiation Guitare",
             "category": "music",
             "distance": 3.4,
-            "date": "2023-11-26T16:00:00",
+            "date": "2026-11-26T16:00:00",
             "location": "Opéra de Toulon",
             "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=800&q=80",
             "description": "Premier cours gratuit pour débutants.",
@@ -425,11 +425,11 @@
             "lng": 5.931
         },
         {
-            "id": 7,
+            "id": "7",
             "title": "Jardin Alexandre 1er",
             "category": "gardening",
             "distance": 1.8,
-            "date": "2023-11-27T10:00:00",
+            "date": "2026-11-27T10:00:00",
             "location": "Centre Ville",
             "image": "https://images.unsplash.com/photo-1416879895691-dc6ce3a63644?auto=format&fit=crop&w=800&q=80",
             "description": "Venez nous aider à planter les bulbes pour le printemps.",
@@ -439,11 +439,11 @@
             "lng": 5.929
         },
         {
-            "id": 8,
+            "id": "8",
             "title": "Atelier Poterie",
             "category": "diy",
             "distance": 4.2,
-            "date": "2023-11-28T18:00:00",
+            "date": "2026-11-28T18:00:00",
             "location": "Atelier du Port",
             "image": "https://images.unsplash.com/photo-1565193566173-7a641d7e9749?auto=format&fit=crop&w=800&q=80",
             "description": "Découverte du tournage et modelage.",
@@ -453,11 +453,11 @@
             "lng": 5.933
         },
         {
-            "id": 9,
+            "id": "9",
             "title": "Club de Lecture",
             "category": "reading",
             "distance": 0.3,
-            "date": "2023-11-29T19:30:00",
+            "date": "2026-11-29T19:30:00",
             "location": "Médiathèque Chalucet",
             "image": "https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=80",
             "description": "Discussion autour du livre du mois.",
@@ -467,11 +467,11 @@
             "lng": 5.932
         },
         {
-            "id": 10,
+            "id": "10",
             "title": "Coding Dojo",
             "category": "coding",
             "distance": 6.5,
-            "date": "2023-11-30T19:00:00",
+            "date": "2026-11-30T19:00:00",
             "location": "TVT Innovation, Toulon",
             "image": "https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=800&q=80",
             "description": "Entraînement au code en pair programming.",

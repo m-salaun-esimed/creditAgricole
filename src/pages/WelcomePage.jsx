@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import * as Avatar from '@radix-ui/react-avatar';
 import { useNavigate } from 'react-router-dom';
 import { ArrowRight, MapPin } from 'lucide-react';
 
@@ -49,7 +50,11 @@ const WelcomePage = () => {
 
             {/* Main Content */}
             <div className={`relative z-10 mt-auto mb-12 transition-all duration-1000 delay-300 transform ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-                <div className="mb-6 flex items-center justify-center w-16 h-16 bg-white/10 backdrop-blur rounded-2xl border border-white/20 shadow-xl">
+
+                {/* Social Proof Badge */}
+
+
+                <div className="mb-4 flex items-center justify-center w-16 h-16 bg-white/10 backdrop-blur rounded-2xl border border-white/20 shadow-xl">
                     <MapPin className="text-primary-400" size={32} />
                 </div>
 
@@ -65,9 +70,9 @@ const WelcomePage = () => {
 
                 <button
                     onClick={() => navigate('/feed')}
-                    className="w-full bg-white text-gray-900 font-bold text-lg py-4 rounded-2xl shadow-xl hover:bg-gray-100 transition-all active:scale-95 flex items-center justify-center gap-2 group"
+                    className="w-full bg-white text-gray-900 font-bold text-lg py-4 rounded-2xl shadow-xl hover:bg-gray-100 transition-all active:scale-95 flex items-center justify-center gap-2 group border-2 border-transparent hover:border-primary-100"
                 >
-                    Explorer le territoire
+                    Rejoindre ma ville
                     <ArrowRight className="group-hover:translate-x-1 transition-transform" />
                 </button>
             </div>

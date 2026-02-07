@@ -5,9 +5,14 @@ import { getIcon } from '../../utils/iconMap';
 const InterestSelector = ({ onComplete }) => {
     const [activities, setActivities] = useState([]);
     const [selected, setSelected] = useState([]);
+    const [maxDistance, setMaxDistance] = useState(50);
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
+        // Load existing preferences if any
+        const storedDistance = localStorage.getItem('userMaxDistance');
+        if (storedDistance) setMaxDistance(Number(storedDistance));
+
         fetch('http://localhost:3000/activities')
             .then(res => res.json())
             .then(data => {
@@ -29,6 +34,7 @@ const InterestSelector = ({ onComplete }) => {
 
     const handleSave = () => {
         localStorage.setItem('userInterests', JSON.stringify(selected));
+        localStorage.setItem('userMaxDistance', maxDistance.toString());
         onComplete();
     };
 
@@ -78,6 +84,26 @@ const InterestSelector = ({ onComplete }) => {
                             </button>
                         );
                     })}
+                </div>
+
+                <div className="mb-8">
+                    <label className="block text-gray-700 font-bold mb-4 text-center">
+                        Rayon de recherche : <span className="text-primary-600">{maxDistance === 100 ? 'Tout le département' : `${maxDistance} km`}</span>
+                    </label>
+                    <input
+                        type="range"
+                        min="5"
+                        max="100"
+                        step="5"
+                        value={maxDistance}
+                        onChange={(e) => setMaxDistance(Number(e.target.value))}
+                        className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-primary-600"
+                    />
+                    <div className="flex justify-between text-xs text-gray-400 mt-2">
+                        <span>5 km</span>
+                        <span>50 km</span>
+                        <span>100+ km</span>
+                    </div>
                 </div>
 
                 <div className="fixed bottom-0 left-0 right-0 p-6 bg-white/90 backdrop-blur-md border-t border-gray-100 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)] flex justify-center z-50">

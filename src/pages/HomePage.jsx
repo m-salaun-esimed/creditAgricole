@@ -72,14 +72,31 @@ const HomePage = () => {
 
     const handleResetFilters = () => {
         localStorage.setItem('userInterests', '[]'); // Store empty array to prevent onboarding loop
+        localStorage.removeItem('userMaxDistance'); // Reset distance
         setUserInterests([]);
+        setMaxDistance(100); // Default back to max
         setFilteredEvents(events); // Show all events
     };
 
     // Determine events to display based on view
+    const [maxDistance, setMaxDistance] = useState(50);
+
+    useEffect(() => {
+        const storedDistance = localStorage.getItem('userMaxDistance');
+        if (storedDistance) setMaxDistance(Number(storedDistance));
+    }, []);
+
     const eventsToDisplay = currentView === 'likes'
         ? events.filter(e => likedEventIds.includes(e.id))
-        : (userInterests.length > 0 ? filteredEvents : events); // If no interests, show all
+        : events.filter(e => {
+            // Logic: 
+            // 1. If interests are selected, event must match one of them.
+            // 2. AND event must be within maxDistance (if dist exists).
+            const matchesInterest = userInterests.length === 0 || userInterests.includes(e.category);
+            const matchesDistance = !e.distance || e.distance <= maxDistance; // If no distance on event, show it (or hide it, depending on rule. Assuming show for now).
+
+            return matchesInterest && matchesDistance;
+        });
 
     if (showOnboarding) {
         return <InterestSelector onComplete={handleOnboardingComplete} />;
@@ -87,10 +104,12 @@ const HomePage = () => {
 
     return (
         <div className="h-screen w-full bg-black overflow-hidden relative">
-            {/* Transparent Floating Header */}
-            <div className="absolute top-0 left-0 right-0 z-30 p-4 bg-gradient-to-b from-black/60 to-transparent pointer-events-none">
-                <div className="flex items-center justify-between pointer-events-auto">
-                    <div className="flex gap-4 text-white font-bold text-lg">
+            {/* Transparent Floating Header with CA Green Gradient */}
+            <div className="absolute top-0 left-0 right-0 z-30 p-4 bg-gradient-to-b from-[#006F4E]/95 to-transparent pointer-events-none">
+                <div className="relative flex items-center justify-center pointer-events-auto">
+
+                    {/* Centered Tabs */}
+                    <div className="flex gap-6 text-white font-bold text-lg">
                         <button
                             onClick={() => setCurrentView('likes')}
                             className={`${currentView === 'likes' ? 'border-b-2 border-white pb-1' : 'opacity-50 font-normal hover:opacity-80'}`}
@@ -105,7 +124,7 @@ const HomePage = () => {
                         </button>
                     </div>
 
-                    <div className="flex items-center gap-4">
+                    <div className="absolute right-0 flex items-center gap-4">
                         {/* Filter Reset Button */}
                         {userInterests.length > 0 && currentView === 'foryou' && (
                             <button

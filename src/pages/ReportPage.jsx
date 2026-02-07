@@ -1,12 +1,13 @@
 import React, { useState } from 'react';
-import { Send, MapPin, AlertCircle, Sparkles } from 'lucide-react';
+import { Send, MapPin, AlertCircle, Sparkles, Calendar } from 'lucide-react';
 
 const ReportPage = () => {
     const [step, setStep] = useState(1);
     const [formData, setFormData] = useState({
         category: '',
         description: '',
-        location: ''
+        location: '',
+        date: ''
     });
 
     const handleSubmit = (e) => {
@@ -66,6 +67,21 @@ const ReportPage = () => {
                                     placeholder="Adresse ou quartier concerné"
                                     required
                                     onChange={e => setFormData({ ...formData, location: e.target.value })}
+                                />
+                            </div>
+                        </div>
+
+                        <div>
+                            <label className="block text-sm font-bold text-gray-700 mb-2">
+                                Date souhaitée
+                            </label>
+                            <div className="relative">
+                                <Calendar className="absolute left-4 top-3.5 text-gray-400" size={20} />
+                                <input
+                                    type="date"
+                                    className="w-full pl-12 pr-4 py-3 rounded-xl border border-gray-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-100 outline-none transition-all bg-gray-50 hover:bg-white text-gray-600"
+                                    required
+                                    onChange={e => setFormData({ ...formData, date: e.target.value })}
                                 />
                             </div>
                         </div>

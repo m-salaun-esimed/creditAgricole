@@ -19,6 +19,7 @@ let DefaultIcon = L.icon({
 L.Marker.prototype.options.icon = DefaultIcon;
 
 import Toast from '../components/UI/Toast';
+import ShareModal from '../components/UI/ShareModal';
 
 const EventDetailsPage = () => {
     const { id } = useParams();
@@ -28,12 +29,14 @@ const EventDetailsPage = () => {
     const [isJoined, setIsJoined] = useState(false);
     const [showToast, setShowToast] = useState(false);
     const [toastMessage, setToastMessage] = useState('');
+    const [showShareModal, setShowShareModal] = useState(false);
 
     useEffect(() => {
         // Check if joined
         const joinedEvents = JSON.parse(localStorage.getItem('joinedEvents') || '[]');
         setIsJoined(joinedEvents.includes(Number(id)) || joinedEvents.includes(String(id)));
 
+        console.log("Attempting to fetch event with ID:", id); // DEBUG LOG
         fetch(`http://localhost:3000/events/${id}`)
             .then(res => {
                 if (!res.ok) {
@@ -79,6 +82,13 @@ const EventDetailsPage = () => {
         <div className="min-h-screen bg-white pb-24">
             <Toast show={showToast} message={toastMessage} onClose={() => setShowToast(false)} />
 
+            <ShareModal
+                isOpen={showShareModal}
+                onClose={() => setShowShareModal(false)}
+                eventUrl={window.location.href}
+                eventTitle={event.title}
+            />
+
             {/* Hero Map */}
             <div className="relative h-72 md:h-96 w-full z-0">
                 <MapContainer
@@ -107,7 +117,10 @@ const EventDetailsPage = () => {
                     <ArrowLeft size={24} />
                 </button>
                 <div className="absolute top-4 right-4 flex gap-2 z-[1000]">
-                    <button className="bg-white/90 backdrop-blur p-2 rounded-full shadow-md text-gray-800 hover:bg-white">
+                    <button
+                        onClick={() => setShowShareModal(true)}
+                        className="bg-white/90 backdrop-blur p-2 rounded-full shadow-md text-gray-800 hover:bg-white"
+                    >
                         <Share2 size={20} />
                     </button>
                     <button className="bg-white/90 backdrop-blur p-2 rounded-full shadow-md text-red-500 hover:bg-white">
@@ -179,16 +192,18 @@ const EventDetailsPage = () => {
             </div>
 
             {/* Sticky Bottom Action */}
-            <div className="fixed bottom-0 left-0 right-0 p-4 bg-white border-t border-gray-100 flex items-center justify-between shadow-lg z-20">
-                <div className="flex flex-col">
-                    <span className="text-xs text-gray-500 uppercase font-bold">Prix</span>
-                    <span className="text-xl font-bold text-gray-900">Gratuit</span>
-                </div>
+            <div className="fixed bottom-0 left-0 right-0 p-4 bg-white border-t border-gray-100 flex items-center justify-between shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)] z-20 gap-4">
+                <button
+                    className="flex-1 py-3.5 rounded-2xl font-bold text-gray-700 bg-gray-100 hover:bg-gray-200 transition-colors"
+                    onClick={() => alert('Fonctionnalité de chat à venir !')}
+                >
+                    Poser une question
+                </button>
                 <button
                     onClick={handleJoin}
-                    className={`px-8 py-3 rounded-xl font-bold text-lg transition-all active:scale-95 shadow-lg ${isJoined
-                        ? 'bg-green-100 text-green-700 hover:bg-green-200'
-                        : 'bg-gray-900 text-white hover:bg-black'
+                    className={`flex-[2] py-3.5 rounded-2xl font-bold text-lg transition-all active:scale-95 shadow-xl ${isJoined
+                        ? 'bg-green-100 text-green-700 border-2 border-green-200'
+                        : 'bg-primary-600 text-white hover:bg-primary-700 hover:shadow-primary-500/30'
                         }`}
                 >
                     {isJoined ? 'Inscrit ✓' : 'Je participe'}

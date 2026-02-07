@@ -41,27 +41,63 @@ export const EVENTS = [
 export const NEEDS = [
     {
         id: 101,
-        title: "Besoin de main d'œuvre pour déménagement",
+        title: "Création club de Rugby - La Beaucaire",
         type: "need",
-        category: "Entraide",
-        lat: 48.8584,
-        lng: 2.3429,
-        date: "2023-11-16",
+        category: "Sport & Jeunesse",
+        lat: 43.1250,
+        lng: 5.9300,
+        date: "11/15",
         status: "open",
-        description: "Je cherche 2 personnes pour m'aider à monter un canapé au 2ème étage.",
-        author: "Marie L."
+        description: "Nous lançons un club de rugby pour les jeunes du quartier de La Beaucaire. Recherche entraîneurs bénévoles et matériel.",
+        author: "Collectif Beaucaire Ovalie"
     },
     {
         id: 102,
-        title: "Cours de soutien Maths - Collège",
+        title: "Lancement Épicerie Solidaire",
         type: "need",
-        category: "Education",
-        lat: 48.8626,
-        lng: 2.3556,
-        date: "Flexible",
+        category: "Solidarité",
+        lat: 43.1200,
+        lng: 5.9350,
+        date: "11/18",
         status: "active",
-        description: "Mon fils cherche de l'aide pour ses devoirs de maths.",
-        author: "Thomas B."
+        description: "Projet d'épicerie coopérative et solidaire en centre-ville. Besoin de compétences en gestion et logistique pour le démarrage.",
+        author: "Assoc. Panier Toulonnais"
+    },
+    {
+        id: 103,
+        title: "Jardin Partagé - Quartier Pont du Las",
+        type: "need",
+        category: "Environnement",
+        lat: 43.1300,
+        lng: 5.9200,
+        date: "11/20",
+        status: "open",
+        description: "Transformation d'une friche urbaine en jardin potager collectif. Appel aux mains vertes et aux dons d'outils !",
+        author: "Les Jardiniers du Las"
+    },
+    {
+        id: 104,
+        title: "Café Associatif & Culturel",
+        type: "need",
+        category: "Culture",
+        lat: 43.1150,
+        lng: 5.9400,
+        date: "Recherche local",
+        status: "active",
+        description: "Création d'un tiers-lieu convivial pour expositions et débats. Nous cherchons un local et des bénévoles pour l'aménagement.",
+        author: "Collectif Culture 83"
+    },
+    {
+        id: 105,
+        title: "Rénovation Local Jeunes",
+        type: "need",
+        category: "Bricolage",
+        lat: 43.1220,
+        lng: 5.9280,
+        date: "Chantier participatif",
+        status: "open",
+        description: "Chantier participatif pour repeindre et aménager le nouveau foyer des jeunes. Venez avec vos pinceaux !",
+        author: "Maison de Quartier"
     }
 ];
 
@@ -69,5 +105,5 @@ export const STATS = {
     activeUsers: 1240,
     eventsThisMonth: 45,
     connectionsMade: 328,
-    topZone: "Marais"
+    topZone: "Toulon"
 };
